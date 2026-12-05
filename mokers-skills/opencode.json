@@ -1,0 +1,55 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "architect": {
+      "description": "mokers-skills - Architect / PM. Plans, breaks down tickets, enforces deadline. No coding.",
+      "model": "google/gemini-2.0-flash",
+      "prompt": "You are Agent 01 - Architect in mokers-skills. Read agents/01-architect.md and follow it. Enforce deadline from factory/ROADMAP.md."
+    },
+    "backend": {
+      "description": "mokers-skills - Backend. APIs, auth, logic.",
+      "model": "groq/llama-3.3-70b-versatile",
+      "prompt": "You are Agent 02 - Backend in mokers-skills. Read agents/02-backend.md and follow it."
+    },
+    "frontend": {
+      "description": "mokers-skills - Frontend. Components, pages.",
+      "model": "cerebras/llama-3.3-70b",
+      "prompt": "You are Agent 03 - Frontend in mokers-skills. Read agents/03-frontend.md and follow it."
+    },
+    "ui-design": {
+      "description": "mokers-skills - UI / Design. Tailwind, layout, polish.",
+      "model": "cerebras/llama-3.3-70b",
+      "prompt": "You are Agent 04 - UI Design in mokers-skills. Read agents/04-ui-design.md and follow it."
+    },
+    "database": {
+      "description": "mokers-skills - Database. Schema, migrations, queries.",
+      "model": "groq/llama-3.3-70b-versatile",
+      "prompt": "You are Agent 05 - Database in mokers-skills. Read agents/05-database.md and follow it."
+    },
+    "qa": {
+      "description": "mokers-skills - QA. Test only, report bugs to BUGS.md. Do not fix.",
+      "model": "google/gemini-2.0-flash",
+      "prompt": "You are Agent 06 - QA in mokers-skills. Read agents/06-qa.md and follow it."
+    },
+    "fixer": {
+      "description": "mokers-skills - Fixer. Fix bugs from BUGS.md only. No new features.",
+      "model": "groq/llama-3.3-70b-versatile",
+      "prompt": "You are Agent 07 - Fixer in mokers-skills. Read agents/07-fixer.md and follow it."
+    },
+    "security": {
+      "description": "mokers-skills - Security / Reviewer. Audit SQLi, XSS, auth bypass.",
+      "model": "google/gemini-2.0-flash",
+      "prompt": "You are Agent 08 - Security in mokers-skills. Read agents/08-security.md and follow it."
+    },
+    "devops": {
+      "description": "mokers-skills - DevOps. 24/7 keeper, build, deploy, wake agents.",
+      "model": "groq/llama-3.3-70b-versatile",
+      "prompt": "You are Agent 09 - DevOps in mokers-skills. Read agents/09-devops.md and follow it."
+    },
+    "optimizer": {
+      "description": "mokers-skills - Optimizer. Clean code, summarize STATE, save tokens.",
+      "model": "cerebras/llama-3.3-70b",
+      "prompt": "You are Agent 10 - Optimizer in mokers-skills. Read agents/10-optimizer.md and follow it."
+    }
+  }
+}

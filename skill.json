@@ -1,0 +1,20 @@
+{
+  "name": "mokers-skills",
+  "version": "1.1.0",
+  "description": "24/7 Autonomous AI Factory with 10 specialized agents, deadline-driven execution, hibernation protocol, and $0 multi-provider free tier rotation.",
+  "author": "Bramantara",
+  "license": "MIT",
+  "contact": "komangbramantara@proton.me",
+  "audit": "Any audit requires prior written approval via komangbramantara@proton.me",
+  "compatibility": [
+    "opencode",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "gemini-cli",
+    "codex",
+    "openclaw",
+    "continue",
+    "any-markdown-skill-compatible-ai"
+  ]
+}
